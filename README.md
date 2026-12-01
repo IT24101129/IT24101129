@@ -1,16 +1,134 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**IT24101129/IT24101129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# AMASHA WIJETHUNGA
 
-Here are some ideas to get you started:
+### AI/ML ENGINEERING · APPLIED MACHINE LEARNING · AI SYSTEMS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Exploring intelligent systems, building practical solutions, and understanding the relationship between technology and people.*
+
+[LinkedIn](https://www.linkedin.com/in/amasha-wijethunga-259269411) · [GitHub](https://github.com/IT24101129) · Kandy, Sri Lanka
+
+---
+
+✦ **A LITTLE INTRODUCTION** ✦
+
+</div>
+
+Hi! I'm Amasha, a third-year Information Technology undergraduate specialising in Artificial Intelligence at SLIIT.
+
+I'm interested in applied machine learning, intelligent systems and the practical applications of AI. I enjoy exploring problems, experimenting with different approaches and turning ideas into useful systems.
+
+Outside technology, I enjoy psychology, literature, film and storytelling — interests that continue to shape how I see the world.
+
+---
+
+## ✦ SELECTED WORK
+
+**01 / AI-Driven Tourist Demand Forecasting & Decision Support System**
+
+An AI-driven tourism demand forecasting and decision-support system designed to analyse tourism trends and support data-driven planning.
+
+- Developed forecasting models using XGBoost and LSTM.
+- Explored tourism demand patterns and relevant influencing factors.
+- Built interactive decision-support and forecasting features.
+
+`Python` `XGBoost` `LSTM` `Streamlit` `PostgreSQL`
+
+**02 / FixFlow — AI-Based Maintenance Management System**
+
+An AI-assisted maintenance management system designed to streamline maintenance requests, prioritisation, assignment and work-order management.
+
+- Responsible for Request Intake and Classification.
+- Worked on request ownership and editing rules.
+- Implemented AI-assisted classification workflows.
+
+`ASP.NET Core` `React` `Flutter` `PostgreSQL` `Python`
+
+---
+
+## ✦ RESEARCH & PUBLICATIONS
+
+**01 / Tourism Demand Forecasting**
+
+Research connected to my AI-driven tourist demand forecasting project.
+
+🏆 DTECBIZ 2026 — Best Paper Award
+
+**02 / AI Chatbots and Student Mental Health Help-Seeking**
+
+Research exploring AI chatbots and student mental health help-seeking.
+
+- Presenter and Corresponding Author
+- Research sample: 60 participants
+- DTECBIZ 2026
+
+---
+
+## ✦ SKILLS & TECHNOLOGIES
+
+**PROGRAMMING**
+
+`Python` `Java` `C#` `SQL`
+
+**MACHINE LEARNING**
+
+`Scikit-learn` `XGBoost` `TensorFlow` `Predictive Modelling` `Forecasting`
+
+**DATA & ANALYSIS**
+
+`Pandas` `NumPy` `Matplotlib` `Data Preprocessing`
+
+**AI & RESEARCH**
+
+`Applied Machine Learning` `AI Systems` `Research Methodology` `Responsible AI`
+
+**DEVELOPMENT**
+
+`React` `ASP.NET Core` `Streamlit` `REST APIs`
+
+**DATABASES & TOOLS**
+
+`PostgreSQL` `Supabase` `Git` `GitHub` `VS Code`
+
+---
+
+## ✦ EDUCATION
+
+**Sri Lanka Institute of Information Technology (SLIIT)**
+
+BSc (Hons) Information Technology  
+Specialisation: Artificial Intelligence
+
+- Third-year undergraduate
+- CGPA: 3.48 / 4.00
+- Expected Graduation: 2028
+
+---
+
+## ✦ CERTIFICATIONS
+
+- Cyber Security and Networking Fundamentals — IIT
+- Python Certification(s) — University of Moratuwa
+- SLIIT AI/ML Stage 1
+
+---
+
+## ✦ BEYOND THE CODE
+
+Interested in the ways technology, creativity and human behaviour intersect.
+
+Usually exploring something new, working on a project, reading fiction or finding another film to watch.
+
+---
+
+<div align="center">
+
+### LET'S CONNECT
+
+Interested in AI, technology, research or potential collaborations? I'd love to connect.
+
+[LinkedIn](https://www.linkedin.com/in/amasha-wijethunga-259269411) · [GitHub](https://github.com/IT24101129)
+
+*More projects and portfolio updates coming soon.*
+
+</div>
