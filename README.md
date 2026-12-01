@@ -1,12 +1,10 @@
  <div align="center">
 
-# AMASHA WIJETHUNGA
+<div align="center">
+  <img src="header.png" width="100%" alt="Amasha Wijethunga - AI/ML Engineering">
+</div>
 
-### AI/ML ENGINEERING · APPLIED MACHINE LEARNING · AI SYSTEMS
-
-*Exploring intelligent systems, building practical solutions, and understanding the relationship between technology and people.*
-
-[LinkedIn](https://www.linkedin.com/in/amasha-wijethunga-259269411) · [GitHub](https://github.com/IT24101129) · Kandy, Sri Lanka
+[LinkedIn](https://www.linkedin.com/in/amasha-wijethunga-259269411) · [GitHub](https://github.com/IT24101129) · Colombo, Sri Lanka
 
 ---
 <div align="center">
