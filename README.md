@@ -14,11 +14,17 @@
 
 </div>
 
-Hi! I'm Amasha, a third-year Information Technology undergraduate specialising in Artificial Intelligence at SLIIT.
+# Hi, I'm Amasha! ✳
 
-I'm interested in applied machine learning, intelligent systems and the practical applications of AI. I enjoy exploring problems, experimenting with different approaches and turning ideas into useful systems.
+**AI/ML Engineering Undergraduate | Applied Machine Learning | AI Systems**
 
-Outside technology, I enjoy psychology, literature, film and storytelling — interests that continue to shape how I see the world.
+I'm a third-year Information Technology undergraduate specialising in Artificial Intelligence at SLIIT, interested in building practical machine learning solutions and exploring how intelligent systems can solve real-world problems.
+
+I enjoy working across the process of turning an idea into something useful — from understanding the problem and exploring data to developing, evaluating, and refining models.
+
+Currently focused on strengthening my foundations in machine learning, AI systems, and responsible AI while building projects that connect technical work with real-world applications.
+
+📍 Colombo, Sri Lanka · 🎓 SLIIT
 
 ---
 
