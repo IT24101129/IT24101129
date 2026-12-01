@@ -9,6 +9,9 @@
 [LinkedIn](https://www.linkedin.com/in/amasha-wijethunga-259269411) · [GitHub](https://github.com/IT24101129) · Kandy, Sri Lanka
 
 ---
+<div align="center">
+  <img src="header.png" width="100%" alt="Amasha Wijethunga - AI/ML Engineering">
+</div>
 
 ✦ **A LITTLE INTRODUCTION** ✦
 
@@ -135,6 +138,5 @@ Interested in AI, technology, research or potential collaborations? I'd love to 
 
 [LinkedIn](https://www.linkedin.com/in/amasha-wijethunga-259269411) · [GitHub](https://github.com/IT24101129)
 
-*More projects and portfolio updates coming soon.*
 
 </div>
